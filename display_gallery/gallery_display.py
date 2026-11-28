@@ -410,7 +410,8 @@ class GalleryDisplay:
 
         # Hearts today
         if state.today_hearts > 0:
-            txt = f"♥  {state.today_hearts}  hearts earned today"
+            heart_word = "heart" if state.today_hearts == 1 else "hearts"
+            txt = f"♥  {state.today_hearts}  {heart_word} earned today"
             sub = fonts["subtitle"].render(txt, True, AMBER)
         else:
             sub = fonts["subtitle"].render(
